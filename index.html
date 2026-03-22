@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Practice Notes App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="app">
+    <h1>Practice Notes</h1>
+
+    <div class="note-input">
+      <textarea id="noteText" placeholder="Write your note here..."></textarea>
+      <button id="addNoteBtn">Add Note</button>
+    </div>
+
+    <button id="toggleTheme">🌙 Dark Mode</button>
+
+    <h2>Your Notes</h2>
+    <div id="notesContainer" class="notes-container"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
